@@ -55,8 +55,8 @@ final class scoring {
     /**
      * Overall score.
      *
-     * @param array<string, int|null> $areascores Area id => score.
-     * @param array<string, int> $weights Area id => weight.
+     * @param array $areascores Area id => score (int or null).
+     * @param int[] $weights Area id => weight.
      * @return int|null Null when no area has a score or all weights are 0.
      */
     public static function overall_score(array $areascores, array $weights): ?int {
@@ -79,7 +79,7 @@ final class scoring {
     /**
      * Area and overall scores for a set of findings.
      *
-     * @param array<string, finding> $findings Check reference => finding.
+     * @param finding[] $findings Check reference => finding.
      * @param string[] $muted Muted check references.
      * @param registry|null $registry
      * @return array{areas: array<string, int|null>, overall: int|null}

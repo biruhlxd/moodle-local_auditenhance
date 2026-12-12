@@ -27,7 +27,7 @@ use local_auditenhance\local\severity;
 
 defined('MOODLE_INTERNAL') || die();
 
-require_once(__DIR__ . '/../fixtures/fixture_plugininfo.php');
+require_once(__DIR__ . '/../../fixtures/fixture_plugininfo.php');
 
 #[\PHPUnit\Framework\Attributes\CoversClass(privacymissing::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(privacynull::class)]
