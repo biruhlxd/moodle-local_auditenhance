@@ -23,14 +23,15 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once(__DIR__ . '/../fixtures/test_registry_helper.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(run_audit::class)]
 /**
  * Tests for the ad hoc audit task.
  *
  * @package    local_auditenhance
  * @copyright  2026 Biruh Alemnew
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\task\run_audit
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(run_audit::class)]
 final class run_audit_test extends \advanced_testcase {
     use \local_auditenhance\test_registry_helper;
 

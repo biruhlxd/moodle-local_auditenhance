@@ -23,13 +23,6 @@ use local_auditenhance\local\results;
 use local_auditenhance\local\run_context;
 use local_auditenhance\local\run_manager;
 
-/**
- * Tests for the content scanner, content sources and Brickfield results.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(content_scanner::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(brickfield_scanner::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\local\content\brickfield::class)]
@@ -40,6 +33,23 @@ use local_auditenhance\local\run_manager;
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\local\content\source\question_text::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\local\items::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\output\course_page::class)]
+/**
+ * Tests for the content scanner, content sources and Brickfield results.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\local\scanner\content_scanner
+ * @covers     \local_auditenhance\local\scanner\brickfield_scanner
+ * @covers     \local_auditenhance\local\content\brickfield
+ * @covers     \local_auditenhance\local\content\source\course_summary
+ * @covers     \local_auditenhance\local\content\source\course_section
+ * @covers     \local_auditenhance\local\content\source\module_field
+ * @covers     \local_auditenhance\local\content\source\book_chapter
+ * @covers     \local_auditenhance\local\content\source\question_text
+ * @covers     \local_auditenhance\local\items
+ * @covers     \local_auditenhance\output\course_page
+ */
 final class content_scanner_test extends \advanced_testcase {
     /** @var string HTML with one image without alt text. */
     private const BAD = '<p>Intro <img src="x.png"></p>';

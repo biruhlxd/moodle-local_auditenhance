@@ -16,14 +16,15 @@
 
 namespace local_auditenhance\local;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(settings::class)]
 /**
  * Tests for the plugin settings.
  *
  * @package    local_auditenhance
  * @copyright  2026 Biruh Alemnew
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\local\settings
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(settings::class)]
 final class settings_test extends \advanced_testcase {
     /**
      * Every threshold and setting has its strings.

@@ -22,15 +22,17 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once(__DIR__ . '/../fixtures/test_registry_helper.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(registry::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(register_extensions::class)]
 /**
  * Tests for the registry and the register_extensions hook.
  *
  * @package    local_auditenhance
  * @copyright  2026 Biruh Alemnew
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\local\registry
+ * @covers     \local_auditenhance\hook\register_extensions
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(registry::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(register_extensions::class)]
 final class registry_test extends \advanced_testcase {
     use \local_auditenhance\test_registry_helper;
 

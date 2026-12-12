@@ -20,13 +20,6 @@ use local_auditenhance\local\finding;
 use local_auditenhance\local\run_context;
 use local_auditenhance\local\severity;
 
-/**
- * Tests for the site hygiene checks.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(neverloggedin::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(inactiveusers::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(suspendedenrolled::class)]
@@ -38,6 +31,24 @@ use local_auditenhance\local\severity;
 #[\PHPUnit\Framework\Attributes\CoversClass(completionoff::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(unusedplugins::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(disabledplugins::class)]
+/**
+ * Tests for the site hygiene checks.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\check\hygiene\neverloggedin
+ * @covers     \local_auditenhance\check\hygiene\inactiveusers
+ * @covers     \local_auditenhance\check\hygiene\suspendedenrolled
+ * @covers     \local_auditenhance\check\hygiene\duplicateemails
+ * @covers     \local_auditenhance\check\hygiene\emptycourses
+ * @covers     \local_auditenhance\check\hygiene\noteacher
+ * @covers     \local_auditenhance\check\hygiene\courseinactive
+ * @covers     \local_auditenhance\check\hygiene\endedvisible
+ * @covers     \local_auditenhance\check\hygiene\completionoff
+ * @covers     \local_auditenhance\check\hygiene\unusedplugins
+ * @covers     \local_auditenhance\check\hygiene\disabledplugins
+ */
 final class hygiene_test extends \advanced_testcase {
     /**
      * Evaluate a check in a live context.
