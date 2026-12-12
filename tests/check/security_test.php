@@ -20,13 +20,6 @@ use local_auditenhance\local\finding;
 use local_auditenhance\local\run_context;
 use local_auditenhance\local\severity;
 
-/**
- * Tests for the security and configuration checks.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(debugdisplay::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(cronrunning::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(forcehttps::class)]
@@ -40,6 +33,26 @@ use local_auditenhance\local\severity;
 #[\PHPUnit\Framework\Attributes\CoversClass(riskycaps::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(coreversion::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(pluginupdates::class)]
+/**
+ * Tests for the security and configuration checks.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\check\security\debugdisplay
+ * @covers     \local_auditenhance\check\security\cronrunning
+ * @covers     \local_auditenhance\check\security\forcehttps
+ * @covers     \local_auditenhance\check\security\passwordpolicy
+ * @covers     \local_auditenhance\check\security\selfregistration
+ * @covers     \local_auditenhance\check\security\guestlogin
+ * @covers     \local_auditenhance\check\security\crawlers
+ * @covers     \local_auditenhance\check\security\siteadmins
+ * @covers     \local_auditenhance\check\security\adminlogin
+ * @covers     \local_auditenhance\check\security\defaultadmin
+ * @covers     \local_auditenhance\check\security\riskycaps
+ * @covers     \local_auditenhance\check\security\coreversion
+ * @covers     \local_auditenhance\check\security\pluginupdates
+ */
 final class security_test extends \advanced_testcase {
     /**
      * Evaluate a check in a live context.

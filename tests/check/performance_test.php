@@ -21,13 +21,6 @@ use local_auditenhance\local\run_context;
 use local_auditenhance\local\severity;
 use local_auditenhance\local\site_info;
 
-/**
- * Tests for the performance and storage checks.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(mucdefaults::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(opcache::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(sessionhandler::class)]
@@ -40,6 +33,25 @@ use local_auditenhance\local\site_info;
 #[\PHPUnit\Framework\Attributes\CoversClass(slowtasks::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(adhocbacklog::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\local\site_info::class)]
+/**
+ * Tests for the performance and storage checks.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\check\performance\mucdefaults
+ * @covers     \local_auditenhance\check\performance\opcache
+ * @covers     \local_auditenhance\check\performance\sessionhandler
+ * @covers     \local_auditenhance\check\performance\largecourses
+ * @covers     \local_auditenhance\check\performance\largefiles
+ * @covers     \local_auditenhance\check\performance\orphanedfiles
+ * @covers     \local_auditenhance\check\performance\backupretention
+ * @covers     \local_auditenhance\check\performance\logretention
+ * @covers     \local_auditenhance\check\performance\failedtasks
+ * @covers     \local_auditenhance\check\performance\slowtasks
+ * @covers     \local_auditenhance\check\performance\adhocbacklog
+ * @covers     \local_auditenhance\local\site_info
+ */
 final class performance_test extends \advanced_testcase {
     /**
      * Evaluate a check in a live context.

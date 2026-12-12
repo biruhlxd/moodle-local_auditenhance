@@ -22,13 +22,6 @@ use local_auditenhance\local\finding;
 use local_auditenhance\local\run_context;
 use local_auditenhance\local\severity;
 
-/**
- * Tests for the accessibility checks.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(imagealt::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(headings::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(linktext::class)]
@@ -40,6 +33,24 @@ use local_auditenhance\local\severity;
 #[\PHPUnit\Framework\Attributes\CoversClass(statement::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(themecontrast::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\local\content\content_check_base::class)]
+/**
+ * Tests for the accessibility checks.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\check\accessibility\imagealt
+ * @covers     \local_auditenhance\check\accessibility\headings
+ * @covers     \local_auditenhance\check\accessibility\linktext
+ * @covers     \local_auditenhance\check\accessibility\tables
+ * @covers     \local_auditenhance\check\accessibility\contrast
+ * @covers     \local_auditenhance\check\accessibility\media
+ * @covers     \local_auditenhance\check\accessibility\documents
+ * @covers     \local_auditenhance\check\accessibility\htmllang
+ * @covers     \local_auditenhance\check\accessibility\statement
+ * @covers     \local_auditenhance\check\accessibility\themecontrast
+ * @covers     \local_auditenhance\local\content\content_check_base
+ */
 final class accessibility_test extends \advanced_testcase {
     /**
      * Run a content check on some HTML.

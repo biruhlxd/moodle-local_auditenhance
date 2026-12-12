@@ -16,14 +16,15 @@
 
 namespace local_auditenhance\local\content;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(html::class)]
 /**
  * Tests for the HTML helpers.
  *
  * @package    local_auditenhance
  * @copyright  2026 Biruh Alemnew
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\local\content\html
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(html::class)]
 final class html_test extends \basic_testcase {
     /**
      * Parsing keeps UTF-8 text and wraps content in the root element.

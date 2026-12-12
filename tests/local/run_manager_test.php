@@ -20,19 +20,25 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once(__DIR__ . '/../fixtures/test_registry_helper.php');
 
-/**
- * Tests for runs, run storage and results.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(run_manager::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(run_context::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(results::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(finding::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(item::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(summary::class)]
+/**
+ * Tests for runs, run storage and results.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\local\run_manager
+ * @covers     \local_auditenhance\local\run_context
+ * @covers     \local_auditenhance\local\results
+ * @covers     \local_auditenhance\local\finding
+ * @covers     \local_auditenhance\local\item
+ * @covers     \local_auditenhance\local\summary
+ */
 final class run_manager_test extends \advanced_testcase {
     use \local_auditenhance\test_registry_helper;
 

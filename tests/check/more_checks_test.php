@@ -28,13 +28,6 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once(__DIR__ . '/../fixtures/fixture_plugininfo.php');
 
-/**
- * Tests for the checks added in 1.2.0.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(security\mfa::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(security\webservicetokens::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(security\phpversion::class)]
@@ -44,6 +37,22 @@ require_once(__DIR__ . '/../fixtures/fixture_plugininfo.php');
 #[\PHPUnit\Framework\Attributes\CoversClass(pluginrisk\staleplugins::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(accessibility\iframetitles::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(accessibility\autoplay::class)]
+/**
+ * Tests for the checks added in 1.2.0.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\check\security\mfa
+ * @covers     \local_auditenhance\check\security\webservicetokens
+ * @covers     \local_auditenhance\check\security\phpversion
+ * @covers     \local_auditenhance\check\performance\diskspace
+ * @covers     \local_auditenhance\check\hygiene\emptycategories
+ * @covers     \local_auditenhance\check\hygiene\noenrolments
+ * @covers     \local_auditenhance\check\pluginrisk\staleplugins
+ * @covers     \local_auditenhance\check\accessibility\iframetitles
+ * @covers     \local_auditenhance\check\accessibility\autoplay
+ */
 final class more_checks_test extends \advanced_testcase {
     /**
      * Evaluate a check.

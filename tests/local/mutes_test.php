@@ -16,14 +16,15 @@
 
 namespace local_auditenhance\local;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(mutes::class)]
 /**
  * Tests for mutes.
  *
  * @package    local_auditenhance
  * @copyright  2026 Biruh Alemnew
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\local\mutes
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(mutes::class)]
 final class mutes_test extends \advanced_testcase {
     /**
      * Mute and unmute a check, with events.

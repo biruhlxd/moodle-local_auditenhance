@@ -20,17 +20,21 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once(__DIR__ . '/../fixtures/test_registry_helper.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(item_mutes::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\event\item_muted::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\event\item_unmuted::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\output\mutes_page::class)]
 /**
  * Tests for muting single items or all items of a component.
  *
  * @package    local_auditenhance
  * @copyright  2026 Biruh Alemnew
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\local\item_mutes
+ * @covers     \local_auditenhance\event\item_muted
+ * @covers     \local_auditenhance\event\item_unmuted
+ * @covers     \local_auditenhance\output\mutes_page
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(item_mutes::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\event\item_muted::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\event\item_unmuted::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\output\mutes_page::class)]
 final class item_mutes_test extends \advanced_testcase {
     use \local_auditenhance\test_registry_helper;
 

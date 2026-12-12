@@ -20,13 +20,6 @@ use local_auditenhance\local\mutes;
 use local_auditenhance\local\registry;
 use local_auditenhance\local\run_manager;
 
-/**
- * Tests for the screens' template data and rendering.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(overview_page::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(area_page::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(courses_page::class)]
@@ -36,6 +29,22 @@ use local_auditenhance\local\run_manager;
 #[\PHPUnit\Framework\Attributes\CoversClass(mute_action::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(page::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(renderer::class)]
+/**
+ * Tests for the screens' template data and rendering.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\output\overview_page
+ * @covers     \local_auditenhance\output\area_page
+ * @covers     \local_auditenhance\output\courses_page
+ * @covers     \local_auditenhance\output\plugins_page
+ * @covers     \local_auditenhance\output\mutes_page
+ * @covers     \local_auditenhance\output\finding_exporter
+ * @covers     \local_auditenhance\output\mute_action
+ * @covers     \local_auditenhance\output\page
+ * @covers     \local_auditenhance\output\renderer
+ */
 final class screens_test extends \advanced_testcase {
     /**
      * Renderer.

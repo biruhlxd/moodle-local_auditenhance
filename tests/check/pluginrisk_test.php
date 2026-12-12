@@ -29,13 +29,6 @@ defined('MOODLE_INTERNAL') || die();
 
 require_once(__DIR__ . '/../fixtures/fixture_plugininfo.php');
 
-/**
- * Tests for the plugin risk checks, the code analyser and the plugin scanner.
- *
- * @package    local_auditenhance
- * @copyright  2026 Biruh Alemnew
- * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- */
 #[\PHPUnit\Framework\Attributes\CoversClass(privacymissing::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(privacynull::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(privacymetadata::class)]
@@ -56,6 +49,33 @@ require_once(__DIR__ . '/../fixtures/fixture_plugininfo.php');
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\local\plugins\scanned_plugin::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\local\scanner\plugin_scanner::class)]
 #[\PHPUnit\Framework\Attributes\CoversClass(\local_auditenhance\task\detect_plugin_changes::class)]
+/**
+ * Tests for the plugin risk checks, the code analyser and the plugin scanner.
+ *
+ * @package    local_auditenhance
+ * @copyright  2026 Biruh Alemnew
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\check\pluginrisk\privacymissing
+ * @covers     \local_auditenhance\check\pluginrisk\privacynull
+ * @covers     \local_auditenhance\check\pluginrisk\privacymetadata
+ * @covers     \local_auditenhance\check\pluginrisk\versionsupport
+ * @covers     \local_auditenhance\check\pluginrisk\deprecatedapis
+ * @covers     \local_auditenhance\check\pluginrisk\missingdeps
+ * @covers     \local_auditenhance\check\pluginrisk\unsafefunctions
+ * @covers     \local_auditenhance\check\pluginrisk\rawinput
+ * @covers     \local_auditenhance\check\pluginrisk\sqlconcat
+ * @covers     \local_auditenhance\check\pluginrisk\missingversion
+ * @covers     \local_auditenhance\check\pluginrisk\licenceheader
+ * @covers     \local_auditenhance\check\pluginrisk\langstrings
+ * @covers     \local_auditenhance\check\pluginrisk\riskycapsdefault
+ * @covers     \local_auditenhance\check\pluginrisk\riskyoverrides
+ * @covers     \local_auditenhance\check\pluginrisk\roleescalation
+ * @covers     \local_auditenhance\check\pluginrisk\correlation
+ * @covers     \local_auditenhance\local\plugins\code_analyser
+ * @covers     \local_auditenhance\local\plugins\scanned_plugin
+ * @covers     \local_auditenhance\local\scanner\plugin_scanner
+ * @covers     \local_auditenhance\task\detect_plugin_changes
+ */
 final class pluginrisk_test extends \advanced_testcase {
     /**
      * Load the fixture privacy providers.

@@ -16,15 +16,17 @@
 
 namespace local_auditenhance\local;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(scoring::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(severity::class)]
 /**
  * Tests for the scoring engine and severities.
  *
  * @package    local_auditenhance
  * @copyright  2026 Biruh Alemnew
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @covers     \local_auditenhance\local\scoring
+ * @covers     \local_auditenhance\local\severity
  */
-#[\PHPUnit\Framework\Attributes\CoversClass(scoring::class)]
-#[\PHPUnit\Framework\Attributes\CoversClass(severity::class)]
 final class scoring_test extends \advanced_testcase {
     /**
      * Area score subtracts penalties and ignores skipped checks.
