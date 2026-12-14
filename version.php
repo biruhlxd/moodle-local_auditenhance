@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_auditenhance';
-$plugin->version = 2026120202;
+$plugin->version = 2026121400;
 $plugin->requires = 2024100700;
 $plugin->supported = [405, 503];
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = '1.2.3';
+$plugin->release = '1.2.4';
