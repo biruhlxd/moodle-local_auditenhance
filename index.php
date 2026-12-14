@@ -42,7 +42,7 @@ if (optional_param('run', 0, PARAM_BOOL) && confirm_sesskey()) {
 $active = run_manager::get_active_run();
 if ($active) {
     // Reload the page while an audit runs so the progress bar moves.
-    $PAGE->requires->js_init_code('setTimeout(function() { window.location.reload(); }, 15000);');
+    $PAGE->requires->js_call_amd('local_auditenhance/reload', 'init', [15000]);
 }
 
 echo page::start('overview', $title, [], $active ? (int)$active->id : null);

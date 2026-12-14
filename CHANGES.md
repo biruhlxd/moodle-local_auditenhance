@@ -1,5 +1,11 @@
 # Changes
 
+## 1.2.4 (2026-12-14)
+
+- LICENSE file (GNU GPL v3) in the plugin root.
+- The overview reloads during an audit through an AMD module (local_auditenhance/reload) instead of inline JavaScript.
+- Fresh installs no longer report CHAR NOT NULL columns with an empty default (fixed in db/install.xml).
+
 ## 1.2.3 (2026-11-27)
 
 - Area pages and the other screens keep Site administration > Reports selected in the menu and show the full
